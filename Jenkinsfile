@@ -3,7 +3,7 @@ agent any
 stages {
 stage('Checkout') {
 steps {
-git branch: 'main', url: 'https://github.com/DebugDiary/labsheet1-2023VZ70011.git'
+git branch: 'main', url: 'https://github.com/Yuvarani-2/labsheet1-2023vz70011.git'
 }
 }
 stage('Test') {
